@@ -65,7 +65,10 @@
     font-size: 76px;
    animation: popUp 3.2s cubic-bezier(.2,.8,.2,1) forwards;
 transform: translateY(60px);
-
+}
+.text button:hover {
+  background: rgb(186, 186, 186);
+  color: rgb(145, 37, 37);
 }
 
 @keyframes popUp {
@@ -114,6 +117,10 @@ transform: translateY(60px);
     transform: translateY(0);
   }
 }
+.t2 button:hover {
+  background: rgb(186, 186, 186);
+  color: rgb(145, 37, 37);
+}
 
 .t3{
    margin-top: 20px;
@@ -152,6 +159,10 @@ transform: translateY(60px);
     transform: translateY(0);
   }
 
+}
+.text3 button:hover {
+  background: rgb(186, 186, 186);
+  color: rgb(145, 37, 37);
 }
 .spec{
     font-size: 100px;
@@ -193,6 +204,10 @@ transform: translateY(60px);
 .imgg img{
     width: 400px;
     height: 400px;
+}
+.imgg img:hover {
+  transform: scale(1.01);
+  cursor: pointer;
 }
 .v-line {
   width: 1px;
